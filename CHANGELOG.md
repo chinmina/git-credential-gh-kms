@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.2](https://github.com/chinmina/git-credential-gh-kms/compare/v1.0.1...v1.0.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency go to v1.27.5 ([#25](https://github.com/chinmina/git-credential-gh-kms/issues/25)) ([cb54a02](https://github.com/chinmina/git-credential-gh-kms/commit/cb54a02c13d7e17b7fd97a737a6347ba6f75b71f))
+* **deps:** update dependency goreleaser to v2.20.5 ([#23](https://github.com/chinmina/git-credential-gh-kms/issues/23)) ([c678bcd](https://github.com/chinmina/git-credential-gh-kms/commit/c678bcd750495c29a39719d1d28ee4bdb1fd5ecc))
+* **deps:** update github actions ([#24](https://github.com/chinmina/git-credential-gh-kms/issues/24)) ([b1dac6c](https://github.com/chinmina/git-credential-gh-kms/commit/b1dac6c53b36d6148cbae9e5c55f75dffaa5b598))
+* **deps:** update go dependencies ([#22](https://github.com/chinmina/git-credential-gh-kms/issues/22)) ([b4b86d3](https://github.com/chinmina/git-credential-gh-kms/commit/b4b86d3717612a1f135993a5c46d6d9611864264))
+* **deps:** update go dependencies ([#27](https://github.com/chinmina/git-credential-gh-kms/issues/27)) ([969a04c](https://github.com/chinmina/git-credential-gh-kms/commit/969a04ca7a65f9e4fe49c507b6fb3101caaa95ec))
+
 ## [1.0.1](https://github.com/chinmina/git-credential-gh-kms/compare/v1.0.0...v1.0.1) (2026-11-12)
 
 
