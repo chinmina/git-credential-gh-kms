@@ -237,6 +237,7 @@ func mint(ctx context.Context, client *http.Client, kmsClient signer, s *setting
 		return nil, err
 	}
 
+	//nolint:gosec // G125: installationID is a decimal uint64 and cannot contain path traversal characters.
 	endpoint := s.api.JoinPath("app", "installations", strconv.FormatUint(s.installationID, 10), "access_tokens")
 
 	req, err := http.NewRequestWithContext(ctx, http.MethodPost, endpoint.String(), bytes.NewReader(s.body))
