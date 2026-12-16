@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.3](https://github.com/chinmina/git-credential-gh-kms/compare/v1.0.2...v1.0.3) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** update dependency golangci-lint to v2.16.0 ([#30](https://github.com/chinmina/git-credential-gh-kms/issues/30)) ([2215e85](https://github.com/chinmina/git-credential-gh-kms/commit/2215e85092fc0f66535bcbf57b1adc7bba2200a2))
+* **deps:** update dependency goreleaser to v2.20.6 ([#33](https://github.com/chinmina/git-credential-gh-kms/issues/33)) ([f0a3537](https://github.com/chinmina/git-credential-gh-kms/commit/f0a35378263243692bb7b18ec26fef3820661f68))
+* **deps:** update go dependencies ([#29](https://github.com/chinmina/git-credential-gh-kms/issues/29)) ([f034eff](https://github.com/chinmina/git-credential-gh-kms/commit/f034eff36b8abf7e588a22db240a7d6bfe472657))
+* **deps:** update go dependencies ([#32](https://github.com/chinmina/git-credential-gh-kms/issues/32)) ([63af906](https://github.com/chinmina/git-credential-gh-kms/commit/63af906957d95c04464147f0ea0955b4e2692f55))
+* **deps:** update jdx/mise-action action to v5.6.0 ([#28](https://github.com/chinmina/git-credential-gh-kms/issues/28)) ([51d2b93](https://github.com/chinmina/git-credential-gh-kms/commit/51d2b93da872a2a9c4719f03698e2e01a1f5af91))
+
 ## [1.0.2](https://github.com/chinmina/git-credential-gh-kms/compare/v1.0.1...v1.0.2) (2026-12-12)
 
 
